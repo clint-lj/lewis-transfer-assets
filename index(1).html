@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lewis Transfers</title>
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Lewis Transfers">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#0d0d0f">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="https://clint-lj.github.io/lewis-transfer-assets/LJ%20TRANSFER%20ICON.png">
+  <link rel="apple-touch-icon-precomposed" href="https://clint-lj.github.io/lewis-transfer-assets/LJ%20TRANSFER%20ICON.png">
+  <link rel="icon" type="image/png" href="https://clint-lj.github.io/lewis-transfer-assets/LJ%20TRANSFER%20ICON.png">
+
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      min-height: 100%;
+      margin: 0;
+      background: #0d0d0f;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      padding:
+        max(24px, env(safe-area-inset-top))
+        24px
+        max(24px, env(safe-area-inset-bottom));
+      color: #ffffff;
+    }
+
+    .launch-card {
+      width: min(100%, 420px);
+      text-align: center;
+    }
+
+    .logo {
+      display: block;
+      width: 148px;
+      height: 148px;
+      margin: 0 auto 26px;
+      border-radius: 28px;
+      object-fit: cover;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    p {
+      margin: 12px 0 0;
+      color: #bdbdbd;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .loader {
+      width: 34px;
+      height: 34px;
+      margin: 30px auto 0;
+      border: 3px solid rgba(255,255,255,0.20);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: spin 0.85s linear infinite;
+    }
+
+    .fallback {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 13px 20px;
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 999px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <main class="launch-card">
+    <img class="logo" src="https://clint-lj.github.io/lewis-transfer-assets/LJ%20TRANSFER%20ICON.png" alt="Lewis Transfers">
+    <h1>Lewis Transfers</h1>
+    <p>Opening the transfer portal…</p>
+    <div class="loader" aria-hidden="true"></div>
+    <a class="fallback" href="https://script.google.com/a/macros/lewisusa.com/s/AKfycbymZ3v3yvzq6fj-jHc-fachum8LISsrM99qPhTkzWXFTTkKcqosnfHAXZDP977WB_Jb/exec">Open Transfer Portal</a>
+  </main>
+
+  <script>
+    window.setTimeout(function () {
+      window.location.replace('https://script.google.com/a/macros/lewisusa.com/s/AKfycbymZ3v3yvzq6fj-jHc-fachum8LISsrM99qPhTkzWXFTTkKcqosnfHAXZDP977WB_Jb/exec');
+    }, 700);
+  </script>
+</body>
+</html>
